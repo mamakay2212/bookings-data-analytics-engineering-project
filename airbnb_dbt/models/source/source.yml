@@ -1,0 +1,9 @@
+
+sources:
+  - name: airbnb
+    database: majindogo-data-project
+    schema: airbnb 
+    tables:
+      - name: src_hosts
+      - name: src_listings
+      - name: src_bookings
