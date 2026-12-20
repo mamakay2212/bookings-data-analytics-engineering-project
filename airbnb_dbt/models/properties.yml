@@ -1,5 +1,0 @@
-models:
-  - name: bronze
-    description: "Bronze layer for Airbnb data"
-    config:
-      materialized: table

@@ -19,12 +19,14 @@ models:
     # Config indicated by + and applies to all files under models/
     bronze:
       +materialized: table
-      +schema: bronze
+      +schema: airbnb
     
     silver:
       +materialized: table
-      +schema: silver
+      +schema: airbnb
     
-      gold:
-        +materialized: table
-        +schema: gold
+    gold:
+      +materialized: table
+      +schema: airbnb
+      ephemeral:
+        +materialized: ephemeral
