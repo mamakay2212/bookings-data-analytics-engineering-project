@@ -128,5 +128,6 @@ dbt docs serve
 ```
 
 ## Future Improvements
+- Implement additional data quality tests.
 - Integrate automated CI/CD workflows.
 - Build a Power BI dashboard for Airbnb performance analysis.
