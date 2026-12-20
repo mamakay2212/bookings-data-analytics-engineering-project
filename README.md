@@ -7,19 +7,24 @@ This project demonstrates the development of an end-to-end analytics engineering
 The objective is to transform raw Airbnb data into structured, reliable and analytics-ready datasets that support business reporting and decision-making.
 
 The project follows a Medallion Architecture, consisting of Bronze, Silver and Gold layers.
-
-airbnb_dbt/
-├── analyses/
-├── macros/
-├── models/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
-├── snapshots/
-├── tests/
-├── dbt_project.yml
-├── packages.yml
-└── README.md
+```
+bookings-data/
+│
+├── airbnb_dbt/
+│   ├── analyses/
+│   ├── macros/
+│   ├── models/
+│   │   ├── bronze/
+│   │   ├── silver/
+│   │   └── gold/
+│   ├── snapshots/
+│   ├── tests/
+│   ├── dbt_project.yml
+│   └── packages.yml
+│
+├── README.md
+└── .gitignore
+```
 
 ## Tech Stack
 
